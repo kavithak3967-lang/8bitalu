@@ -1,0 +1,8 @@
+ADD: A=10 B=5 Result=15 Carry=0
+SUB: A=10 B=5 Result=5 Carry=0
+AND: A=10 B=5 Result=0
+OR : A=10 B=5 Result=15
+XOR: A=10 B=5 Result=15
+NOT: A=10 Result=245
+INC: A=10 Result=11
+DEC: A=10 Result=9
